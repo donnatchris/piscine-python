@@ -1,5 +1,5 @@
 from load_csv import load
-from pandas import DataFrame, Series
+from pandas import DataFrame
 import matplotlib.pyplot as plt
 from matplotlib.ticker import MultipleLocator
 
